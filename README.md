@@ -8,7 +8,7 @@ I'm a software developer reside in Kota Bandung, Indonesia. 5+ years experience 
 💼 **Currently working on  :** Full-stack web development  
 🤝 **Open to  :** Collaboration and backend/frontend integration projects  
 🧠 **Mindset  :** Continuous learning, clean code, and practical problem-solving  
-🚀 **Advancing in  :** Vue, Java, PHP, JS
+🚀 **Advancing in  :** Vue, Java, PHP, JS, TS
 
 ## 🧰 Tech Stack / Expertise / Tools
 
